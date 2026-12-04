@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "Mate-Simulator",
+  "sourceRepoId": "1389012914",
+  "sourceRepoFullName": "Odum20/Mate-Simulator",
+  "boundaryCounts": {
+    "sourceFilesProtected": 13,
+    "includedFilesCount": 3,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 13,
+  "publicRepoName": "mate-simulator-showcase",
+  "publicRepoFullName": "Odum20/mate-simulator-showcase",
+  "publishedAt": "2026-12-04",
+  "headline": "Mate Simulator",
+  "description": "🚐 An authentic 3D Ghanaian Trotro Conductor & Transit simulation game built with React, Three.js, and WebGL. Navigate bustling Accra corridors, call destinations, pull over for roadside passengers, manage exact fares, and cruise interchanges with live FM radio.",
+  "summary": "🚐 An authentic 3D Ghanaian Trotro Conductor & Transit simulation game built with React, Three.js, and WebGL. Navigate bustling Accra corridors, call destinations, pull over for roadside passengers, manage exact fares, and cruise interchanges with live FM radio.",
+  "license": "All-Rights-Reserved",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://opengraph.githubassets.com/1/Odum20/mate-simulator-showcase",
+  "previewImageSource": "og-image",
+  "liveDemoUrl": "https://mate-simulator.vercel.app",
+  "selectedAssetIds": [
+    "asset_1389012914_0_README_md"
+  ],
+  "quarantineOverrideUnlocked": false
+}
